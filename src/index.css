@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+button{
+  cursor: pointer;
+}
+
+body{
+  overflow-x: hidden;
+}
+
+@theme {
+  --color-custom-green: #3BB77E;
+  --color-custom-gray: #7E7E7E;
+}
