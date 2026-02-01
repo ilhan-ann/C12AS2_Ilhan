@@ -3,6 +3,8 @@ import Button from "./Button";
 import Language from "./Language";
 import Currency from "./Currency";
 import Stick from "./Stick";
+import Login from "./Login";
+import Register from "./Register";
 
 function HeaderTop() {
     const { t } = useTranslation()
@@ -11,11 +13,11 @@ function HeaderTop() {
         <>
             <div className="container mx-auto px-12 flex py-1 items-center justify-between text-custom-gray">
                 <div className="flex items-center">
+                    <Login />
+                    <Stick />
+                    <Register />
+                    <Stick />
                     <Button title={t("about us")} />
-                    <Stick />
-                    <Button title={t("my account")} />
-                    <Stick />
-                    <Button title={t("wishlist")} />
                     <Stick />
                     <Button title={t("order tracking")} />
                 </div>

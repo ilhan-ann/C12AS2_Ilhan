@@ -1,6 +1,10 @@
 export {default as tm} from './tm.png'
 export {default as ru} from './ru.png'
 export {default as en} from './en.png'
+export {default as apple} from './apple.svg'
+export {default as google} from './google.svg'
 
 export {default as banner1} from './Banner/banner1.png'
 export {default as banner2} from './Banner/banner2.png'
+export {default as product1} from './Banner/product1.png'
+export {default as product2} from './Banner/product2.png'

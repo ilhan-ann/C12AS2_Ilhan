@@ -35,16 +35,12 @@ function Banner() {
 
         >
           <SwiperSlide>
-            <div className="">
               <img className="w-full h-full" src={banner1} alt="" />
-        <InputBanner />
-            </div>
+              <InputBanner />
           </SwiperSlide>
           <SwiperSlide>
-            <div className="">
               <img className="w-full h-full" src={banner2} alt="" />
               <InputBanner />
-            </div>
           </SwiperSlide>
         </Swiper>
       </div>
