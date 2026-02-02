@@ -12,7 +12,7 @@ function Navbar() {
 
     return (
         <>
-            <div className="border-y border-gray-300">
+            <div className="border-y border-gray-300 sticky top-0 z-99 bg-white">
                 <div className="container mx-auto px-12 flex justify-between items-center py-6">
                     <div className="flex items-center">
                         <a href="/" className="mr-15"><img src={Nest} /></a>

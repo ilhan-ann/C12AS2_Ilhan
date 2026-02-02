@@ -28,12 +28,9 @@ function ProductCard({ data }: { data: ProductCardProps }) {
               <del className='text-gray-400 px-2 text-sm font-semibold '>${data.price}</del>
             }
           </div>
-          
-           
               <button  className='w-20 transition-all hover:opacity-75 h-10 ml-3 text-custom-green bg-[#DEF9EC] flex justify-center items-center rounded-md'>
                 <BsCart2 size={20} className='mr-2' /> Add
               </button>
-          
         </div>
       </div>
     </div>

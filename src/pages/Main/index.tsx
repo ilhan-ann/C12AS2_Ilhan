@@ -7,15 +7,17 @@ function Main() {
   return (
     <>
       <Banner />
-      <div className="container mx-auto px-12 flex mt-8">
-        <div>
-          {
-            categoryProducts.map((category, index) => (
-              <CategoryMain key={"main-category-" + index} data={category} />
-            ))
-          }
-        </div>
+      <div className="container mx-auto px-12 mt-8">
+        <div className=" flex ">
+          <div>
+            {
+              categoryProducts.map((category, index) => (
+                <CategoryMain key={"main-category-" + index} data={category} />
+              ))
+            }
+          </div>
           <Sidebar />
+        </div>
       </div>
     </>
   )

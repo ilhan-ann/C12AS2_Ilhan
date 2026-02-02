@@ -29,16 +29,16 @@ function HeaderBottom() {
         <BusinessButton title={t("pages")} title2={t("1")} title3={t("2")} title4={t("3")} />
         <Button title={t("contact")} />
       </div>
-        <button className="flex items-center text-start px-3 hover:bg-gray-200 rounded transition-all">
-          <BiSupport size={24} className="mr-2" />
-          <div className="text-custom-green text-xl font-bold">
-            1900 - 888
-            <div className="text-sm text-custom-gray font-semibold">
-              24/7 Support Center
-            </div>
+      <button className="flex items-center text-start px-3 hover:bg-gray-200 rounded transition-all">
+        <BiSupport size={24} className="mr-2" />
+        <div className="text-custom-green text-xl font-bold">
+          1900 - 888
+          <div className="text-sm text-custom-gray font-semibold">
+            24/7 Support Center
           </div>
-        </button>
-      </div>
+        </div>
+      </button>
+    </div>
   )
 }
 

@@ -13,7 +13,7 @@ function Language() {
                     <BiChevronDown size={24} className={"font-bold transition-transform " + (open ? "rotate-180" : "")} />
                 </button>
 
-                <div className={"absolute left-0 text-black z-50 bg-white py-1 px-2 rounded flex flex-col shadow transtion-all duration-200 " + (open ? "opacity-100 visible" : "opacity-0 invisible")}>
+                <div className={"absolute left-0 text-black z-100 bg-white py-1 px-2 rounded flex flex-col shadow transtion-all duration-200 " + (open ? "opacity-100 visible" : "opacity-0 invisible")}>
                     <button onClick={() => setOpen(false)} className={"flex items-center p-2 rounded hover:bg-gray-200 bg-gray-100"}>TMT</button>
                     <div className="border-y border-gray-200">
                         <button onClick={() => setOpen(false)} className={"flex items-center p-2 rounded hover:bg-gray-200"}>USD</button>

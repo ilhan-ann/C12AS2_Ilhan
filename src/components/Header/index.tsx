@@ -4,11 +4,13 @@ import Navbar from "./Navbar"
 
 function index() {
   return (
-    <div>
-      <HeaderTop />
+    <>
+      <header>
+        <HeaderTop />
+      </header>
       <Navbar />
       <HeaderBottom />
-    </div>
+    </>
   )
 }
 

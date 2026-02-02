@@ -19,7 +19,7 @@ function CategoryMain({ data }: CategoryMainProps) {
           {data.name}
         </Link>
         <div className='mr-1 flex justify-center items-center text-sm bg-[#BCE3C9] text-[#253D4E] rounded-full h-6 w-6 '>
-          4
+          {data.id}
         </div>
       </div>
 
