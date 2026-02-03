@@ -22,7 +22,7 @@ function InputBanner() {
             type="text"
             placeholder={t("Your email address")} />
           <button type="submit" className=" px-3 py-3 font-semibold rounded-4xl bg-custom-green text-white">
-            {t("subscirbe")}
+            {t("subscribe")}
           </button>
         </div>
       </div>

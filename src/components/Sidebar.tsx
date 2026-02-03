@@ -14,7 +14,7 @@ function Sidebar() {
   return (
     <div className='ml-3 w-2/7 h-full border border-gray-200 mt-4 py-5 px-4 bg-white rounded-3xl shadow-lg'>
       <div className='mb-4'>
-        <span className='text-black ml-3 font-semibold text-2xl border-b-2 border-[#BCE3C9]'>
+        <span className='text-[#253D4E] ml-3 font-semibold text-2xl border-b-2 border-[#BCE3C9]'>
           {t("categories")}
         </span>
       </div>

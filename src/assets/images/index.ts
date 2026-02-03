@@ -6,6 +6,9 @@ export {default as google} from './google.svg'
 
 export {default as banner1} from './Banner/banner1.png'
 export {default as banner2} from './Banner/banner2.png'
+export {default as alt1} from './Banner/alt1.png'
+export {default as alt2} from './Banner/alt2.png'
+export {default as alt3} from './Banner/alt3.png'
 export {default as product1} from './Banner/product1.png'
 export {default as product2} from './Banner/product2.png'
 

@@ -3,33 +3,83 @@ import type { PopupProps } from '../../types/Header'
 import { apple, google } from '../../assets/images'
 
 function Popup({ children, open, setOpen, title, active, setActive, sendData }: PopupProps) {
-
   return (
     <>
-      <div onClick={() => setOpen(false)} className={'fixed top-0 left-0 z-101 h-screen bg-black/40 w-full backdrop-blur-[2px] transition-all ' + (open ? "opacity-100 visible" : "opacity-0 invisible")}></div>
-      <div className={'text-black w-100 -translate-1/2 bg-white rounded py-3 px-5 fixed top-1/2 left-1/2 transition-all z-1000 ' + (open ? "scale-100" : "scale-0")}>
-        <div className='font-semibold text-2xl'>{title}</div>
-        <button onClick={() => setOpen(false)} className='hover:opacity-70 absolute top-1 right-1 bg-red-600 rounded-full text-white p-0.5'>
-          <BiX size={18} />
+      <div
+        onClick={() => setOpen(false)}
+        className={
+          'fixed inset-0 z-101 bg-black/50 backdrop-blur-sm transition-all duration-300 ' +
+          (open ? 'opacity-100 visible' : 'opacity-0 invisible')
+        }
+      />
+      <div
+        className={
+          'fixed top-1/2 left-1/2  z-1000 w-full max-w-lg -translate-x-1/2 -translate-y-1/2 ' +
+          'bg-white rounded-2xl p-6 shadow-2xl transition-all duration-300 ' +
+          (open ? 'scale-100 opacity-100' : 'scale-95 opacity-0')
+        }
+      >
+        <div className="relative mb-4">
+          <h2 className="text-xl font-semibold text-gray-900">{title}</h2>
+          <button
+            onClick={() => setOpen(false)}
+            className="absolute top-0 right-0 text-gray-400 hover:text-gray-700 transition"
+          >
+            <BiX size={22} />
+          </button>
+        </div>
+        <div className="flex justify-end mb-4">
+          <div className="inline-flex rounded-lg overflow-hidden border border-gray-200">
+            <button
+              onClick={() => setActive('phone')}
+              className={
+                'px-4 py-1.5 text-sm transition ' +
+                (active === 'phone'
+                  ? 'bg-white text-blue-600 font-medium shadow'
+                  : 'bg-gray-100 text-gray-600 hover:bg-gray-200')
+              }
+            >
+              Telefon
+            </button>
+            <button
+              onClick={() => setActive('email')}
+              className={
+                'px-4 py-1.5 text-sm transition ' +
+                (active === 'email'
+                  ? 'bg-white text-blue-600 font-medium shadow'
+                  : 'bg-gray-100 text-gray-600 hover:bg-gray-200')
+              }
+            >
+              Email
+            </button>
+          </div>
+        </div>
+        <div className="mb-4">{children}</div>
+        <button
+          onClick={sendData}
+          className="w-full bg-custom-green text-white font-semibold py-2.5 rounded-lg hover:opacity-90 transition"
+        >
+          {title}
         </button>
-
-        <div className='flex justify-end'>
-          <button onClick={() => setActive("phone")} className={'bg-gray-200 py-1 px-3 border border-gray-300 rounded-l shadow-inner  ' + (active == "phone" && "text-blue-500 bg-white")}>Telefon</button>
-          <button onClick={() => setActive("email")} className={'bg-gray-200 py-1 px-3 border border-gray-300 rounded-r shadow-inner  ' + (active == "email" && "text-blue-500 bg-white")}>Email</button>
+        <div className="relative flex justify-center my-5">
+          <div className="absolute inset-x-0 top-1/2 h-px bg-gray-200" />
+          <span className="relative bg-white px-3 text-sm text-gray-500">
+            ýa-da
+          </span>
         </div>
-
-        <div>{children}</div>
-
-        <button onClick={sendData} className='bg-custom-green text-white font-bold w-full hover:opacity-80 py-2 rounded'>{title}</button>
-
-        <div className='relative flex justify-center my-3'>
-          <div className='absolute top-3.5 border-b border-gray-300 w-full'></div>
-          <div className='z-10 bg-white px-2'>ýa-da</div>
-        </div>
-
-        <div className='flex items-center justify-center gap-3'>
-          <a className='border border-gray-500 rounded-xl h-10 w-10 flex items-center justify-center' href=""><img src={google} alt="" /></a>
-          <a className='border border-gray-500 rounded-xl h-10 w-10 flex items-center justify-center' href=""><img src={apple} alt="" /></a>
+        <div className="flex items-center justify-center gap-4">
+          <a
+            className="h-11 w-11 rounded-xl border border-gray-300 flex items-center justify-center hover:bg-gray-50 transition"
+            href=""
+          >
+            <img src={google} alt="Google" />
+          </a>
+          <a
+            className="h-11 w-11 rounded-xl border border-gray-300 flex items-center justify-center hover:bg-gray-50 transition"
+            href=""
+          >
+            <img src={apple} alt="Apple" />
+          </a>
         </div>
       </div>
     </>

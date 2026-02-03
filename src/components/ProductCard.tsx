@@ -1,8 +1,10 @@
 import { product2 } from '../assets/images'
 import { BsCart2 } from 'react-icons/bs'
 import type { ProductCardProps } from '../types/Product'
+import { useTranslation } from 'react-i18next'
 
 function ProductCard({ data }: { data: ProductCardProps }) {
+  const { t } = useTranslation()
 
   return (
     <div className={' bg-white relative rounded-3xl border mb-5 p-5 flex flex-col justify-between border-gray-300'}>
@@ -28,9 +30,9 @@ function ProductCard({ data }: { data: ProductCardProps }) {
               <del className='text-gray-400 px-2 text-sm font-semibold '>${data.price}</del>
             }
           </div>
-              <button  className='w-20 transition-all hover:opacity-75 h-10 ml-3 text-custom-green bg-[#DEF9EC] flex justify-center items-center rounded-md'>
-                <BsCart2 size={20} className='mr-2' /> Add
-              </button>
+          <button className='w-20 transition-all hover:opacity-75 h-10 ml-3 text-custom-green bg-[#DEF9EC] flex justify-center items-center rounded-md'>
+            <BsCart2 size={20} className='mr-2' /> {t("add")}
+          </button>
         </div>
       </div>
     </div>

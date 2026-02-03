@@ -14,7 +14,7 @@ type CategoryMainProps = {
 function CategoryMain({ data }: CategoryMainProps) {
   return (
     <div>
-      <div className='flex justify-between items-center border my-2 rounded-md border-gray-200 p-1 text-[#253D4E] font-bold text-lg hover:text-custom-orange transition-all'>
+      <div className='flex justify-between items-center hover:text-custom-green border my-2 rounded-md border-gray-200 p-1 text-[#253D4E] font-bold text-lg hover:text-custom-orange transition-all'>
         <Link  to={'/category/' + data.id}>
           {data.name}
         </Link>
